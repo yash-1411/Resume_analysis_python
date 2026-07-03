@@ -1,0 +1,18 @@
+# Python
+venv/
+translator-env/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Next.js
+frontend/node_modules/
+frontend/.next/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
